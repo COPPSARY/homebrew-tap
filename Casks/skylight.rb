@@ -1,7 +1,8 @@
-# Written by the Packages workflow of COPPSARY/skylight. Change it there, not here.
+# Published to COPPSARY/homebrew-tap by COPPSARY/skylight, from packaging/macos/skylight.rb.
+# Change it there.
 cask "skylight" do
-  version "0.8.8"
-  sha256 "c527e1a9144b267abdbd881863edf7ef6707284d4f8d271ba8fef9f9e23fd7eb"
+  version "0.8.9"
+  sha256 "6715c31f5136e242d8c92370aaee5df60580c267883114a4cb777335ccdafbdc"
 
   url "https://github.com/COPPSARY/skylight/releases/download/v#{version}/skylight-macos.dmg"
   name "Skylight"
